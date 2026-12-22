@@ -84,7 +84,7 @@
     {"nome": "Livraria e lista de tarefas", "tipo": "Estudo", "descricao": "Sistemas com cadastro, edição e exclusão de registros em banco de dados.", "tags": ["PHP", "MySQL"], "url": "https://github.com/antonio-vinicius-lima-lira?tab=repositories"}
   ],
   "formacao": [
-    {"curso": "Bacharelado em Engenharia da Computação", "instituicao": "Universidade Ceuma", "periodo": "2019 a 2022"}
+    {"curso": "Bacharelado em Engenharia da Computação", "instituicao": "Universidade Ceuma", "periodo": "2019 a 2024"}
   ],
   "certificados": [
     {"nome": "PostgreSQL", "instituicao": "Alura", "data": "setembro de 2022", "tags": ["PostgreSQL"]},
