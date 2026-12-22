@@ -1,4 +1,4 @@
-"""Currículo dinâmico em Flask.
+"""Currículo dinâmico: o Flask prepara os dados e o React desenha a página.
 
 Para mudar o conteúdo, edite só o dados.json. O site relê o arquivo a cada visita.
 """
@@ -6,17 +6,13 @@ import json
 from datetime import date
 from pathlib import Path
 
-from flask import Flask, abort, jsonify, render_template, send_from_directory, url_for
+from flask import Flask, jsonify, redirect, render_template, send_from_directory, url_for
 
 PASTA = Path(__file__).parent
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun",
          "jul", "ago", "set", "out", "nov", "dez"]
 
-app = Flask(__name__)
-
-
-def carregar_dados():
-    return json.loads((PASTA / "dados.json").read_text(encoding="utf-8"))
+app = Flask(__name__, static_folder="docs/static", static_url_path="/static")
 
 
 def ler_mes(texto):
@@ -48,57 +44,33 @@ def duracao(inicio, fim, hoje=None):
     return " e ".join(partes)
 
 
-def montar(foco):
-    """Prepara o currículo para um foco: tudo, programacao ou ensino."""
-    dados = carregar_dados()
-    if foco not in dados["focos"]:
-        abort(404)
-
+def montar():
+    dados = json.loads((PASTA / "dados.json").read_text(encoding="utf-8"))
     for exp in dados["experiencias"]:
         exp["periodo"] = periodo(exp["inicio"], exp["fim"])
         exp["duracao"] = duracao(exp["inicio"], exp["fim"])
-
-    if foco != "tudo":
-        # A experiência do foco escolhido vem primeiro; as outras continuam na ordem.
-        dados["experiencias"].sort(key=lambda e: e["foco"] != foco)
-        dados["competencias"] = [c for c in dados["competencias"] if foco in c["focos"]]
-    if foco == "ensino":
-        dados["projetos"] = []
-
-    # Um pino só fica ligado se algum item da página usa aquela tecnologia.
-    itens = dados["experiencias"] + dados["projetos"] + dados["certificados"]
-    dados["pinos"] = [
-        {"nome": p, "total": sum(p in i["tags"] for i in itens)} for p in dados["pinos"]
-    ]
     return dados
 
 
-def pagina(foco, link, arquivo):
-    """link(foco) e arquivo(nome) mudam entre o site Flask e a versão estática."""
-    dados = montar(foco)
-    return render_template("index.html", d=dados, foco=foco,
-                           atual=dados["focos"][foco], link=link, arquivo=arquivo)
-
-
 @app.get("/")
-@app.get("/<foco>")
-def curriculo(foco="tudo"):
-    return pagina(
-        foco,
-        link=lambda f: url_for("curriculo") if f == "tudo" else url_for("curriculo", foco=f),
-        arquivo=lambda nome: url_for("static", filename=nome),
-    )
+def curriculo():
+    return render_template("index.html", d=montar(), base=url_for("static", filename=""))
+
+
+@app.get("/<any(programacao, ensino):foco>")
+def atalho(foco):
+    return redirect(url_for("curriculo", foco=foco))
 
 
 @app.get("/curriculo.pdf")
 def baixar_pdf():
-    return send_from_directory(PASTA / "static", "curriculo.pdf", as_attachment=True,
+    return send_from_directory(PASTA / "docs" / "static", "curriculo.pdf", as_attachment=True,
                                download_name="Curriculo - Antonio Vinicius Lima Lira.pdf")
 
 
 @app.get("/api/curriculo")
 def api():
-    return jsonify(montar("tudo"))
+    return jsonify(montar())
 
 
 if __name__ == "__main__":

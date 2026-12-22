@@ -1,30 +1,18 @@
-"""Gera uma cópia do site em HTML puro na pasta docs/, para usar no GitHub Pages.
+"""Gera docs/index.html, a cópia em HTML puro que o GitHub Pages mostra.
 
 O GitHub Pages não roda Python. Rode este arquivo de novo sempre que mudar o dados.json.
 """
-import shutil
+from flask import render_template
 
-from app import PASTA, app, carregar_dados, pagina
-
-SAIDA = PASTA / "docs"
+from app import PASTA, app, montar
 
 
 def gerar():
-    if SAIDA.exists():
-        shutil.rmtree(SAIDA)
-    shutil.copytree(PASTA / "static", SAIDA / "static")
-    (SAIDA / ".nojekyll").touch()
-
-    for foco in carregar_dados()["focos"]:
-        nome = "index.html" if foco == "tudo" else f"{foco}.html"
-        with app.test_request_context():
-            html = pagina(
-                foco,
-                link=lambda f: "index.html" if f == "tudo" else f"{f}.html",
-                arquivo=lambda n: f"static/{n}",
-            )
-        (SAIDA / nome).write_text(html, encoding="utf-8")
-    print(f"Site gerado em {SAIDA}")
+    with app.test_request_context():
+        html = render_template("index.html", d=montar(), base="static/")
+    destino = PASTA / "docs" / "index.html"
+    destino.write_text(html, encoding="utf-8")
+    print(f"Página gerada em {destino}")
 
 
 if __name__ == "__main__":

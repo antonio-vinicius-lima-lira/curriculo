@@ -1,33 +1,40 @@
-# Currículo em Flask
+# Currículo dinâmico
 
-## Rodar no computador (Windows)
+Site de currículo feito com Python (Flask) e React, com animações em Motion.
 
-1. Instale o Python 3.9 ou mais novo em https://www.python.org e marque "Add Python to PATH".
-2. Abra o terminal nesta pasta e rode:
+**Ver no ar:** https://antonio-vinicius-lima-lira.github.io/curriculo/
+
+## Como funciona
+
+- O Flask lê o `dados.json`, calcula o tempo em cada cargo e entrega os dados.
+- O React monta a página, com três focos (Programação, Tudo e Ensino) e filtro por tecnologia no chip.
+- `/api/curriculo` devolve os dados em JSON.
+
+Links diretos: `?foco=programacao` e `?foco=ensino`.
+
+## Rodar no computador
+
+Precisa do Python 3.9 ou mais novo.
 
 ```
 pip install -r requirements.txt
 python app.py
 ```
 
-3. Abra http://127.0.0.1:5000
-
-## Páginas
-
-- `/` mostra tudo
-- `/programacao` põe os projetos e o trabalho de desenvolvedor primeiro
-- `/ensino` põe o trabalho de professor primeiro
-- `/curriculo.pdf` baixa o PDF
-- `/api/curriculo` devolve os dados em JSON
+Abra http://127.0.0.1:5000
 
 ## Mudar o conteúdo
 
-Edite só o `dados.json` e atualize a página. O tempo em cada cargo é calculado sozinho.
-Para trocar o PDF, substitua `static/curriculo.pdf`.
+Edite só o `dados.json`. Depois rode `python gerar_estatico.py` e envie as mudanças, porque o GitHub Pages mostra a cópia da pasta `docs`.
 
-## Publicar
+## Mudar a aparência
 
-- **PythonAnywhere:** roda o site em Python. Envie a pasta, crie um app Flask e aponte para `app.py`.
-- **GitHub Pages:** não roda Python. Rode `python gerar_estatico.py` e publique a pasta `docs`.
+O código React fica em `frontend/`. Precisa do Node.js:
 
-Antes de publicar, não use `python app.py` como servidor: ele liga o modo de depuração, que é só para o seu computador.
+```
+cd frontend
+npm install
+npm run build
+```
+
+O `python app.py` liga o modo de depuração e serve só para o seu computador.
