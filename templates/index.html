@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ d.nome }} | {{ d.focos.tudo.titulo }}</title>
+  <meta name="description" content="{{ d.focos.tudo.resumo }}">
+  <link rel="icon" href="{{ base }}icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ base }}estilo.css">
+  <script id="dados" type="application/json">{{ d | tojson }}</script>
+  <script src="{{ base }}app.js" defer></script>
+</head>
+<body>
+<div id="app" data-base="{{ base }}"></div>
+<noscript>
+  <h1>{{ d.nome }}</h1>
+  <p>{{ d.focos.tudo.titulo }}. {{ d.focos.tudo.resumo }}</p>
+  <p><a href="{{ base }}curriculo.pdf">Baixar o currículo em PDF</a> ou escrever para <a href="mailto:{{ d.email }}">{{ d.email }}</a></p>
+</noscript>
+</body>
+</html>
