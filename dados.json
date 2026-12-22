@@ -26,13 +26,13 @@
       "resumo": "Engenheiro da Computação e professor no IEMA, com aulas de Robótica, Análise de Sistemas e Algoritmos e Estrutura de Dados no ensino técnico. Também desenvolvo sites e sistemas web como freelancer."
     }
   },
-  "pinos": ["HTML", "CSS", "JavaScript", "React", "Redux", "Node.js", "PHP", "WordPress", "MySQL", "PostgreSQL", "Arduino", "Algoritmos"],
+  "pinos": ["HTML", "CSS", "JavaScript", "React", "Node.js", "PHP", "Python", "WordPress", "MySQL", "PostgreSQL", "Arduino", "Algoritmos"],
   "competencias": [
     {"grupo": "Front-end", "itens": ["HTML", "CSS", "JavaScript", "React.js", "Redux", "sites responsivos"], "focos": ["programacao"]},
-    {"grupo": "Back-end", "itens": ["PHP", "Node.js", "temas WordPress"], "focos": ["programacao"]},
+    {"grupo": "Back-end", "itens": ["PHP", "Node.js", "Python", "temas WordPress"], "focos": ["programacao"]},
     {"grupo": "Banco de dados", "itens": ["SQL", "MySQL", "PostgreSQL"], "focos": ["programacao"]},
     {"grupo": "Ensino", "itens": ["robótica com Arduino", "algoritmos", "estruturas de dados", "análise de sistemas"], "focos": ["ensino"]},
-    {"grupo": "Outras áreas", "itens": ["GitHub", "automação", "inteligência artificial"], "focos": ["programacao", "ensino"]}
+    {"grupo": "Outras áreas", "itens": ["GitHub", "automação com Arduino e Python", "inteligência artificial"], "focos": ["programacao", "ensino"]}
   ],
   "experiencias": [
     {
@@ -42,9 +42,11 @@
       "inicio": "2025-03",
       "fim": null,
       "foco": "ensino",
-      "tags": ["Arduino", "Algoritmos"],
+      "tags": ["Arduino", "Algoritmos", "Python"],
       "atividades": [
         "Aulas de Robótica, Análise de Sistemas e Algoritmos e Estrutura de Dados no ensino técnico.",
+        "Automação de serviços da escola com Arduino e Python, como sistemas de irrigação e chamada digital.",
+        "Site com inteligência artificial para ajudar os professores da escola.",
         "Orientação e suporte aos alunos nas dúvidas sobre o conteúdo.",
         "Adaptação do ensino às necessidades de cada aluno.",
         "Orientação dos alunos sobre o mercado de trabalho em tecnologia."
