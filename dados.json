@@ -1,0 +1,94 @@
+{
+  "nome": "Antonio Vinicius Lima Lira",
+  "cidade": "Santa Luzia, Maranhão",
+  "telefone": "(98) 97015-1375",
+  "whatsapp": "5598970151375",
+  "email": "aizenban09@gmail.com",
+  "links": [
+    {"nome": "Portfólio", "url": "https://antonio-vinicius-lima-lira.github.io/"},
+    {"nome": "GitHub", "url": "https://github.com/antonio-vinicius-lima-lira"},
+    {"nome": "LinkedIn", "url": "https://www.linkedin.com/in/antonio-vinicius-lima-lira-7249ba1b1"}
+  ],
+  "focos": {
+    "tudo": {
+      "rotulo": "Tudo",
+      "titulo": "Desenvolvedor web full stack e professor de robótica",
+      "resumo": "Engenheiro da Computação que desenvolve sites e sistemas web e ensina tecnologia no ensino técnico. Explico conceitos técnicos com clareza, tanto para alunos quanto para clientes."
+    },
+    "programacao": {
+      "rotulo": "Programação",
+      "titulo": "Desenvolvedor web full stack",
+      "resumo": "Engenheiro da Computação e desenvolvedor freelancer. Trabalho do front-end ao banco de dados, com JavaScript, React, PHP e MySQL, em sites institucionais, landing pages e sistemas web."
+    },
+    "ensino": {
+      "rotulo": "Ensino",
+      "titulo": "Professor de robótica e programação",
+      "resumo": "Engenheiro da Computação e professor no IEMA, com aulas de Robótica, Análise de Sistemas e Algoritmos e Estrutura de Dados no ensino técnico. Também desenvolvo sites e sistemas web como freelancer."
+    }
+  },
+  "pinos": ["HTML", "CSS", "JavaScript", "React", "Redux", "Node.js", "PHP", "WordPress", "MySQL", "PostgreSQL", "Arduino", "Algoritmos"],
+  "competencias": [
+    {"grupo": "Front-end", "itens": ["HTML", "CSS", "JavaScript", "React.js", "Redux", "sites responsivos"], "focos": ["programacao"]},
+    {"grupo": "Back-end", "itens": ["PHP", "Node.js", "temas WordPress"], "focos": ["programacao"]},
+    {"grupo": "Banco de dados", "itens": ["SQL", "MySQL", "PostgreSQL"], "focos": ["programacao"]},
+    {"grupo": "Ensino", "itens": ["robótica com Arduino", "algoritmos", "estruturas de dados", "análise de sistemas"], "focos": ["ensino"]},
+    {"grupo": "Outras áreas", "itens": ["GitHub", "automação", "inteligência artificial"], "focos": ["programacao", "ensino"]}
+  ],
+  "experiencias": [
+    {
+      "cargo": "Professor de Robótica",
+      "empresa": "IEMA",
+      "local": "Santa Luzia, MA",
+      "inicio": "2025-03",
+      "fim": null,
+      "foco": "ensino",
+      "tags": ["Arduino", "Algoritmos"],
+      "atividades": [
+        "Aulas de Robótica, Análise de Sistemas e Algoritmos e Estrutura de Dados no ensino técnico.",
+        "Orientação e suporte aos alunos nas dúvidas sobre o conteúdo.",
+        "Adaptação do ensino às necessidades de cada aluno.",
+        "Orientação dos alunos sobre o mercado de trabalho em tecnologia."
+      ]
+    },
+    {
+      "cargo": "Desenvolvedor Web Freelancer",
+      "empresa": "Autônomo",
+      "local": "Remoto",
+      "inicio": "2024-01",
+      "fim": null,
+      "foco": "programacao",
+      "tags": ["HTML", "CSS", "JavaScript", "React", "Node.js", "PHP", "WordPress"],
+      "atividades": [
+        "Desenvolvimento de sites institucionais, landing pages e sistemas web, da interface ao banco de dados.",
+        "Criação de temas WordPress que o cliente edita pelo próprio painel, sem mexer em código.",
+        "Atendimento do planejamento à publicação, com treinamento do cliente na entrega."
+      ]
+    },
+    {
+      "cargo": "Estagiário de TI",
+      "empresa": "Grupo Marista",
+      "local": "São Luís, MA",
+      "inicio": "2022-02",
+      "fim": "2022-07",
+      "foco": null,
+      "tags": [],
+      "atividades": []
+    }
+  ],
+  "projetos": [
+    {"nome": "Restaurantes perto de você", "tipo": "TCC", "descricao": "Aplicação que encontra restaurantes próximos no Google Maps, com filtros, avaliações e rota até o local.", "tags": ["React", "Redux", "JavaScript"], "url": "https://github.com/antonio-vinicius-lima-lira/restaurante-tcc"},
+    {"nome": "Casa Cuxá", "tipo": "Projeto conceito", "descricao": "Site de restaurante com cardápio online. O cliente monta o pedido e envia pelo WhatsApp.", "tags": ["HTML", "CSS", "JavaScript"], "url": "https://github.com/antonio-vinicius-lima-lira/casa-cuxa"},
+    {"nome": "Escola Ipê Amarelo", "tipo": "Projeto conceito", "descricao": "Site escolar em que os pais acham a turma do filho pela idade e agendam visita.", "tags": ["HTML", "CSS", "JavaScript"], "url": "https://github.com/antonio-vinicius-lima-lira/escola-ipe-amarelo"},
+    {"nome": "Odonto Maré", "tipo": "Projeto conceito", "descricao": "Tema para clínica odontológica, com textos, cores e seções editáveis pelo painel.", "tags": ["WordPress", "PHP"], "url": "https://github.com/antonio-vinicius-lima-lira/tema-wordpress-odonto-mare"},
+    {"nome": "Ribeira Advocacia", "tipo": "Projeto conceito", "descricao": "Tema para escritório de advocacia, com áreas de atuação, etapas do atendimento e contato.", "tags": ["WordPress", "PHP"], "url": "https://github.com/antonio-vinicius-lima-lira/tema-wordpress-ribeira-advocacia"},
+    {"nome": "Livraria e lista de tarefas", "tipo": "Estudo", "descricao": "Sistemas com cadastro, edição e exclusão de registros em banco de dados.", "tags": ["PHP", "MySQL"], "url": "https://github.com/antonio-vinicius-lima-lira?tab=repositories"}
+  ],
+  "formacao": [
+    {"curso": "Bacharelado em Engenharia da Computação", "instituicao": "Universidade Ceuma", "periodo": "2019 a 2022"}
+  ],
+  "certificados": [
+    {"nome": "PostgreSQL", "instituicao": "Alura", "data": "setembro de 2022", "tags": ["PostgreSQL"]},
+    {"nome": "Desenvolvimento Web Completo 2021", "instituicao": "Udemy", "data": "janeiro de 2022", "tags": []},
+    {"nome": "Avaliações de HTML, PHP e React.js", "instituicao": "LinkedIn", "data": "aprovado", "tags": ["HTML", "PHP", "React"]}
+  ]
+}
