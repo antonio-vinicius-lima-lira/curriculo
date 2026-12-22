@@ -45,9 +45,9 @@
       "tags": ["Arduino", "Algoritmos", "Python", "JavaScript"],
       "atividades": [
         "Aulas de Robótica, Análise de Sistemas e Algoritmos e Estrutura de Dados no ensino técnico.",
-        "Sistema de irrigação com Arduino Uno, sensor de umidade do solo, relé, bomba d'água e válvula solenoide.",
+        "Protótipo de irrigação com Arduino Uno, sensor de umidade do solo, relé, bomba d'água e válvula solenoide.",
         "Chamada digital em desenvolvimento: o Arduino lê o cartão RFID (RC522) e envia o código pela USB, e o Python grava a presença em SQLite e mostra a lista em uma página Flask. Também lê QR Code pela câmera.",
-        "Site em JavaScript com inteligência artificial que cria planos de aula, provas e exercícios para os professores.",
+        "Protótipo de site em JavaScript com inteligência artificial que cria planos de aula, provas e exercícios para os professores.",
         "Orientação e suporte aos alunos nas dúvidas sobre o conteúdo.",
         "Adaptação do ensino às necessidades de cada aluno.",
         "Orientação dos alunos sobre o mercado de trabalho em tecnologia."
